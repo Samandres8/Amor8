@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorpresa ❤️</title>
+
+<style>
+body{
+background: linear-gradient(#ff9a9e,#fad0c4);
+font-family: Arial;
+text-align:center;
+margin-top:150px;
+}
+
+button{
+background:#ff4d6d;
+color:white;
+font-size:25px;
+border:none;
+padding:20px 40px;
+border-radius:15px;
+cursor:pointer;
+}
+
+#sorpresa{
+display:none;
+margin-top:40px;
+}
+
+img{
+width:300px;
+border-radius:20px;
+margin-top:20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<button onclick="abrir()">🎁 Ábreme</button>
+
+<div id="sorpresa">
+
+<h1>Para ti mi amor ❤️</h1>
+
+<p>Eres lo mejor que me ha pasado.</p>
+
+<img src="foto.jpg">
+
+</div>
+
+<script>
+function abrir(){
+document.getElementById("sorpresa").style.display="block";
+}
+</script>
+
+</body>
+</html>
